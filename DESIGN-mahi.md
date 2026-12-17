@@ -10,7 +10,7 @@ Files: `index.html` (all HTML, CSS and JavaScript inline; fonts from Google Font
 
 | Item | Decision |
 | --- | --- |
-| Owner | Abdullah Al Mahi, final-year B.Sc. EECE, MIST, Dhaka (graduating 2027), CGPA 3.92 |
+| Owner | Abdullah Al Mahi, final-year B.Sc. EECE, MIST, Dhaka (graduating 2027), CGPA 3.94 |
 | Requested by | Mehedi (friend), built from Mahi's `PORTFOLIO_DATA.md` |
 | Owner's direction | Fixed palette (revised 19 Oct to five colours: `#3282B8`, `#2A2D64`, `#4A4E51`, `#333739`, `#1E2022`) with blue as the primary; style of a dark template reference (cut-out portrait in a coloured ring, kicker labels, solid + outline buttons, card grid with one filled highlight card) |
 | Main audience | Graduate schools and supervisors, VLSI / semiconductor employers, research collaborators |
@@ -53,12 +53,12 @@ Owner's five colours plus tints and shades derived from them (the list has no li
 | Order | Section | Treatment |
 | --- | --- | --- |
 | 1 | Hero | Kicker pill ("Dhaka, Bangladesh · Class of 2027"), name ("Al" outlined, "Mahi" in sky blue), three-line introduction with a blue rule on the left ("Undergraduate Student" in ice blue; "Military Institute of Science and Technology"; "Department of Electrical, Electronic and Communication Engineering" in muted text), one-line intro, buttons, current roles; cut-out portrait breaking out of a blue die-grid disc with a rotating dashed orbit. **No text on or around the portrait** (stat badges removed at the owner's friend's request; the same figures are in the About counters). Portrait tilts with the cursor. Circuit traces fade behind the text column. |
-| 2 | About | Statement with blue marker, three paragraphs, five counters (3.92, 4 papers, 2,000+, 5 projects, 3 roles), four focus cards; the hovered card fills blue like the reference's highlight card |
+| 2 | About | Statement with blue marker, three paragraphs, five counters (3.94, 4 papers, 2,000+, 5 projects, 3 roles), four focus cards; the hovered card fills blue like the reference's highlight card |
 | 3 | CIM lab | Interactive SRAM compute-in-memory toy (section 5) |
 | 4 | Research | Two IEEE papers, then two manuscripts; each a card with a code-drawn figure, venue/status chips, author list (Mahi underlined), key numbers, expandable details |
 | 5 | Projects | Filter (All, VLSI & Memory, Embedded & Robotics, IoT & Wearables); VTOL wide card, SRAM butterfly curve, FormSense trace, 2-layer PCB, PIR lighting room; figures sit below the category chip and animate while on screen |
 | 6 | Experience | Tabs: Industrial attachments (Neural Semiconductor, Walton) / Leadership (3 current roles with a pulsing "Now" dot, 2 earlier roles) |
-| 7 | Education | Degree card with outlined "3.92", HSC and SSC 5.00, three honour cards |
+| 7 | Education | Degree card with outlined "3.94", HSC and SSC 5.00, three honour cards |
 | 8 | Toolkit | Seven "IC packages" (U1–U7) with tools as pins |
 | 9 | Contact | Indigo gradient band, big ice-blue email (one line on desktop, breaks at "@" on phones), Copy email, five profile links, mailto form |
 
@@ -115,6 +115,7 @@ GitHub Pages from the `main` branch, root folder, in Mahi's account `AbdullahAlM
 | 25 Oct 2026 | Updated Robolution counter label to "Organizer · National ROBOLUTION Fest 2025" per user request. |
 | 25 Oct 2026 | Removed 2-Layer PCB and Automated Home Lighting projects per user request; updated engineering projects stat counter from 5 to 3. |
 | 25 Oct 2026 | Replaced text profile link buttons with official transparent SVG logos (LinkedIn, GitHub, Google Scholar, ResearchGate, ORCID) with brand-colored hover micro-interactions. |
+| 17 Dec 2026 | Updated current CGPA from 3.92 to 3.94 following 7th semester results across About prose, animated stat counter, and Education degree card. |
 
 ## 11. Open items
 
